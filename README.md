@@ -1,3 +1,5 @@
+
+
 # ChatGPT Inline Code Renderer
 
 A Chrome extension that dynamically renders HTML code blocks inline on chat.openai.com
@@ -8,7 +10,7 @@ the page is being created. Seamlessly view inline HTML code snippets directly in
 ## Features
 
 - Toggles between HTML code and rendered previews with a single click
-- Supports HTML and SVG code blocks
+- Supports HTML, PHP, and SVG code blocks
 - Renders code blocks inline within HTML/SVG documents
 - Uses a sandboxed iframe to safely display the rendered HTML code
 
